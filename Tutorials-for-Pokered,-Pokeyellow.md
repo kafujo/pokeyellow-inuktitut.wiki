@@ -2,5 +2,6 @@ I'm storing all the wiki tutorials I made here for safekeeping, just in case the
 
 Pokered:
 
+
 Pokeyellow:
-Enable Surfing Pikachu (without Pokemon Stadium)
+[Enable Surfing Pikachu (without Pokemon Stadium)](https://github.com/kafujo/pokeyellow-inuktitut/wiki/Enable-Surfing-Pikachu-Minigame-(without-Pokemon-Stadium))
