@@ -1,6 +1,10 @@
 Enable Pikachu Surfing Minigame
 
-Don’t have Pokemon Stadium? Want to do the Pikachu Surfing minigame? This is quite an easy fix! There are 2 main ways:
+There is a house near the beach where you can play a surfing minigame if your pikachu, which Oak gave you, knows Surf. As pikachu can't learn Surf from HMs, the only way to make that happen was either to get it through Pokemon Stadium, or a real-world event. It means it's pretty much impossible to get it these days without hacking.
+
+The entire Pokemon Yellow game is full of a lot of checks to ensure the pikachu you have is both the one Oak gave you (STARTER_PIKACHU), and one you did not trade away to (then get back from) another player. This makes us have to take a lot of extra steps to change anything involving pikachu or the starter pokemon.
+
+However to hackers this is a relatively easy fix! There are 2 main ways:
 
 WAY ONE: Allow pikachu to learn surf by HMs:
 
@@ -10,7 +14,7 @@ Go to: data/pokemon/base_stats/pikachu.asm
 +	     SUBSTITUTE,   FLASH,        SURF,
 ```
 
-WAY TWO: Disable the check for if pikachu knows surf or not. Code by SatoMew:
+WAY TWO: Disable the check for if pikachu knows surf or not. This way any pikachu caught in your game will be able to do the surfing minigame, but a pikachu traded in from another person's game will not. Code by SatoMew:
 
 Go to: /scripts/SummerBeachHouse.asm and copy-paste this in to the relevant spot: 
 
