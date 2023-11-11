@@ -183,7 +183,7 @@ SetPal_Overworld:
 +; celadon test
 ```
 
-If the above code doesn't work because it makes ALL towns have the rainbow layout instead of just Celadon, put the following code at the top instead:
+If the above code doesn't work because it makes ALL towns have the rainbow layout instead of just Celadon, put the following code at the top instead (this code is proven to work in Pokeyellow):
 
 ```diff
 SetPal_Overworld:
